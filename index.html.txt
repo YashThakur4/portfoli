@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankalp Singh — Data Analyst & CS Undergrad</title>
+    <style>
+        body { font-family: Arial; margin: 0; padding: 0; background: #f7f7f7; }
+        section { padding: 50px 15%; }
+        h1, h2, h3 { margin-bottom: 10px; }
+        .hero { background: black; color: white; padding: 80px 15%; }
+        .skills span, .tech span { 
+            display: inline-block; 
+            background: #eee; padding: 8px 14px; 
+            margin: 4px; border-radius: 6px;
+        }
+        a { color: royalblue; text-decoration: none; }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Sankalp Singh</h1>
+    <h3>Data Analyst & CS Undergrad at LPU — I transform raw data into meaningful insights using Power BI, SQL, Python and analytics dashboards.</h3>
+    <p>Focused on data visualization, dashboard development, and practical analytical solutions that support decision‑making.</p>
+
+    <p>
+        <a href="#projects">View Projects ↓</a> | 
+        <a href="mailto:sankalpsingh352@gmail.com">Get in Touch ✉</a>
+    </p>
+</section>
+
+<!-- EXPERIENCE -->
+<section>
+    <h2>Experience</h2>
+
+    <h3>📊 Data Analytics Projects & Industry Exposure</h3>
+
+    <h3>01 — Data Analyst (Project-Based Work)</h3>
+    <ul>
+        <li>Created Power BI dashboards to analyze market trends and consumer behavior.</li>
+        <li>Developed 50+ DAX measures to extract deep insights.</li>
+        <li>Used AI visuals for accurate, automated trend detection.</li>
+        <li>Published dashboards on Power BI Service with data lineage tracking.</li>
+    </ul>
+
+    <h3>02 — Database Developer (Project)</h3>
+    <ul>
+        <li>Built MySQL backend for a Hospital Management System.</li>
+        <li>Implemented complete CRUD operations and connected with Python Tkinter.</li>
+        <li>Optimized SQL queries and applied indexing to speed up search performance.</li>
+        <li>Worked collaboratively to deliver a functional, real-world application.</li>
+    </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <h3>📈 Market Segment Dashboard (Jan 2025 – Feb 2025)</h3>
+    <ul>
+        <li>Developed interactive Power BI dashboards analyzing market segments and consumer behavior.</li>
+        <li>Built 50+ DAX measures for KPIs and deep insights.</li>
+        <li>Integrated AI insights for automated anomaly detection.</li>
+        <li>Hosted on Power BI Service with Lineage View support.</li>
+    </ul>
+    <p><b>Tech:</b> Power BI, DAX, NumPy, Pandas</p>
+
+    <h3>🏥 Hospital Management System (Jul 2025 – Sep 2025)</h3>
+    <ul>
+        <li>Designed MySQL database for patient and prescription management.</li>
+        <li>Implemented CRUD operations and Python Tkinter UI.</li>
+        <li>Applied indexing to improve query performance significantly.</li>
+        <li>Worked in a team following real development workflow.</li>
+    </ul>
+    <p><b>Tech:</b> MySQL, Python, Tkinter</p>
+
+    <h3>🚗 Car Rental System (Summer Training Project — 2024)</h3>
+    <ul>
+        <li>Developed OOP-based rental system using C++.</li>
+        <li>Automatic price calculation based on rental days.</li>
+        <li>Handled customers, billing, and vehicle listings using classes.</li>
+        <li>Console-based interactive application.</li>
+    </ul>
+    <p><b>Tech:</b> C++ (OOP)</p>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <h2>Skills</h2>
+
+    <h3>💬 Languages & Data</h3>
+    <div class="skills">
+        <span>C++</span> <span>DSA</span> <span>Python</span>
+        <span>NumPy</span> <span>Pandas</span>
+    </div>
+
+    <h3>📊 Analytics Tools</h3>
+    <div class="skills">
+        <span>Power BI</span> <span>Tableau</span> <span>Excel</span>
+        <span>Jupyter Notebook</span>
+    </div>
+
+    <h3>🗄️ Databases</h3>
+    <div class="skills">
+        <span>MySQL</span>
+    </div>
+
+    <h3>🛠 Tools</h3>
+    <div class="skills">
+        <span>VS Code</span> <span>Git</span>
+    </div>
+
+    <h3>Soft Skills</h3>
+    <div class="skills">
+        <span>Problem Solving</span>
+        <span>Time Management</span>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section>
+    <h2>Achievements & Certifications</h2>
+
+    <ul>
+        <li>Cloud Computing — NPTEL (Nov 2025)</li>
+        <li>DSA & C++ — Udemy Certification (Mar 2024)</li>
+        <li>100+ problems solved on LeetCode (C++ & DSA)</li>
+        <li>HackerRank Contest Rating: 1403</li>
+    </ul>
+</section>
+
+<!-- EDUCATION -->
+<section>
+    <h2>Education</h2>
+
+    <h3>Lovely Professional University</h3>
+    <p>B.Tech — CSE | CGPA: 6.91<br>Since Aug 2023, Punjab</p>
+
+    <h3>Bishop Johnson School & College</h3>
+    <p>Intermediate — 61% (2022)</p>
+    <p>Matriculation — 58% (2020)</p>
+</section>
+
+<!-- CONTACT -->
+<section>
+    <h2>📬 Get in Touch</h2>
+    <p>Open to data analyst roles, internships, and collaborations.</p>
+
+    <p>
+        ✉ Email: <a href="mailto:sankalpsingh352@gmail.com">sankalpsingh352@gmail.com</a><br>
+        🔗 LinkedIn: <a href="[linkedin.com](https://linkedin.com/in/sankalp-singh41)">linkedin.com/in/sankalp-singh41</a><br>
+        📱 Mobile: <a href="tel:+919044347191">+91 90443 47191</a>
+    </p>
+</section>
+
+</body>
+</html>
